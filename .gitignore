@@ -1,0 +1,22 @@
+# Binary
+brox
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Test artifacts
+tmp/
+tmp_*
+*.html
+
+# Environment
+.env
